@@ -1,0 +1,26 @@
+drop table if exists subject_charts cascade;
+drop table if exists opinions cascade;
+drop table if exists media_versions cascade;
+drop table if exists media_files cascade;
+drop table if exists page_versions cascade;
+drop table if exists pages cascade;
+drop table if exists moderation_logs cascade;
+drop table if exists registered_users cascade;
+drop table if exists eligible_students cascade;
+drop table if exists subject_lecturers cascade;
+drop table if exists subjects cascade;
+drop table if exists lecturers cascade;
+drop table if exists semesters cascade;
+drop table if exists uni_programs cascade;
+
+drop type if exists media_content cascade;
+drop type if exists moderator_targets cascade;
+drop type if exists moderator_action cascade;
+drop type if exists ban_cause cascade;
+drop type if exists teacher_type cascade;
+drop type if exists media_type cascade;
+drop type if exists chart_type cascade;
+drop type if exists page_type cascade;
+drop type if exists subject_type cascade;
+drop type if exists uni_cycle cascade;
+drop type if exists user_type cascade;
