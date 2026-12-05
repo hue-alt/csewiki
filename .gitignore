@@ -25,7 +25,7 @@ htmlcov/
 storage/
 uploads/
 
-# Frontend (na później)
+# Frontend
 node_modules/
 frontend/dist/
 frontend/.next/
